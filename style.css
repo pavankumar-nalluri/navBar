@@ -1,0 +1,11 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 100px;
+}
+.links{
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+    
+}
